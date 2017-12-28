@@ -9,10 +9,10 @@ MVP should be the point to measure if this is a viable project. Features are fea
 - **Basic UI that allows the user to search for a company.**
 - **Initial dataset with real companies**
   - Can be based on Fortune 500 or maybe Fortune 50. 
-  - At least partially automated (core company information is extracted automatically from Internet, but might require some manual curation, with the aim to fully automate it)
+  - At least partially automated (core company information is extracted automatically from Internet, but might require some manual curation, with the aim to fully automate it).
   - Companies profiles have categories for the issues/highlights.
   - Data can fit offline
-- **App can work offline:** so no need to deploy to the cloud yet)
+- **App can work offline:** so no need to deploy to the cloud yet.
 - **UI is easily configurable:** besides CSS, the company profile should be easily changed. It might happen really often so it needs to be flexible.
 
 # Development
