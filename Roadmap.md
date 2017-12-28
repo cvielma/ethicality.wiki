@@ -8,10 +8,10 @@ MVP should be the point to measure if this is a viable project. Features are fea
 ## Milestones
 - **Basic UI that allows the user to search for a company.**
 - **Initial dataset with real companies**
--- Can be based on Fortune 500 or maybe Fortune 50. 
--- At least partially automated (core company information is extracted automatically from Internet, but might require some manual curation, with the aim to fully automate it)
--- Companies profiles have categories for the issues/highlights.
--- Data can fit offline
+  - Can be based on Fortune 500 or maybe Fortune 50. 
+  - At least partially automated (core company information is extracted automatically from Internet, but might require some manual curation, with the aim to fully automate it)
+  - Companies profiles have categories for the issues/highlights.
+  - Data can fit offline
 - **App can work offline:** so no need to deploy to the cloud yet)
 - **UI is easily configurable:** besides CSS, the company profile should be easily changed. It might happen really often so it needs to be flexible.
 
@@ -31,13 +31,13 @@ Hopefully we will be able to run it on a free-tier from a cloud provider. If it 
 
 ## Milestones
 - **Release**: 
--- Have a stable development cycle and deployment to cloud provider.
--- Have basic monitoring (for billing, but also impact).
--- Release to App/Play Store
--- Announce it.
--- Reach out to companies that might be interested in the App or an adaptation of it (RankABrand, EthicalConsumer, the GoodGuide and similar).
+  - Have a stable development cycle and deployment to cloud provider.
+  - Have basic monitoring (for billing, but also impact).
+  - Release to App/Play Store
+  - Announce it.
+  - Reach out to companies that might be interested in the App or an adaptation of it (RankABrand, EthicalConsumer, the GoodGuide and similar).
 - **Robust testing**: 
--- App has been tested in multiple devices to confirm it will work on many modern devices.
+  - App has been tested in multiple devices to confirm it will work on many modern devices.
 
 # Additional Features
 These are features I have in mind but will probably add once the child is out there we might get more knowledge and ability to improve it.
